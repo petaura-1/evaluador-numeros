@@ -1,3 +1,4 @@
+
 import java.util.Scanner;
 
 public class EvaluadorNumerosCli {
@@ -56,18 +57,19 @@ public class EvaluadorNumerosCli {
         int numero = entrada.nextInt();
 
         if (evaluador.esPar(numero)) {
-    System.out.println("El numero " + numero + " es PAR.");
-} else {
-    System.out.println("El numero " + numero + " es IMPAR.");
-}
+            System.out.println("El numero " + numero + " es PAR.");
+        } else {
+            System.out.println("El numero " + numero + " es IMPAR.");
+        }
+    }
 
     private void verificarSigno() {
-    System.out.print("Ingrese un numero: ");
-    int numero = entrada.nextInt();
+        System.out.print("Ingrese un numero: ");
+        int numero = entrada.nextInt();
 
-    System.out.println("El numero " + numero + " es " 
-            + evaluador.determinarSigno(numero) + ".");
-}
+        System.out.println("El numero " + numero + " es "
+                + evaluador.determinarSigno(numero) + ".");
+    }
 
     private void verificarMultiplo() {
         System.out.print("Ingrese el primer numero: ");
@@ -78,16 +80,18 @@ public class EvaluadorNumerosCli {
 
         if (divisor == 0) {
             System.out.println("No se puede verificar un multiplo usando cero como divisor.");
-       } else if (evaluador.esMultiplo(numero, divisor)) {
-    System.out.println("El numero " + numero + " SI es multiplo de " + divisor + ".");
-} else {
-    System.out.println("El numero " + numero + " NO es multiplo de " + divisor + ".");
-}
+        } else if (evaluador.esMultiplo(numero, divisor)) {
+            System.out.println("El numero " + numero + " SI es multiplo de " + divisor + ".");
+        } else {
+            System.out.println("El numero " + numero + " NO es multiplo de " + divisor + ".");
+        }
+    }
 
     private void clasificarNumero() {
-    System.out.print("Ingrese un numero: ");
-    int numero = entrada.nextInt();
+        System.out.print("Ingrese un numero: ");
+        int numero = entrada.nextInt();
 
-    System.out.println("El numero " + numero + " pertenece al rango: "
-            + evaluador.clasificarRango(numero) + ".");
+        System.out.println("El numero " + numero + " pertenece al rango: "
+                + evaluador.clasificarRango(numero) + ".");
+    }
 }
