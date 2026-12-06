@@ -1,0 +1,12 @@
+# Archivos compilados de Java
+*.class
+
+# Carpetas de compilacion
+bin/
+out/
+
+# Configuracion de Visual Studio Code
+.vscode/
+
+# Archivos temporales
+*.log
