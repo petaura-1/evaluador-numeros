@@ -85,9 +85,9 @@ public class EvaluadorNumerosCli {
 }
 
     private void clasificarNumero() {
-        System.out.print("Ingrese un numero: ");
-        int numero = entrada.nextInt();
+    System.out.print("Ingrese un numero: ");
+    int numero = entrada.nextInt();
 
-        System.out.println("Clasificacion: " + evaluador.clasificarRango(numero));
-    }
+    System.out.println("El numero " + numero + " pertenece al rango: "
+            + evaluador.clasificarRango(numero) + ".");
 }
