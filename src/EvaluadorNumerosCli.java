@@ -62,11 +62,12 @@ public class EvaluadorNumerosCli {
 }
 
     private void verificarSigno() {
-        System.out.print("Ingrese un numero: ");
-        int numero = entrada.nextInt();
+    System.out.print("Ingrese un numero: ");
+    int numero = entrada.nextInt();
 
-        System.out.println("El numero es " + evaluador.determinarSigno(numero) + ".");
-    }
+    System.out.println("El numero " + numero + " es " 
+            + evaluador.determinarSigno(numero) + ".");
+}
 
     private void verificarMultiplo() {
         System.out.print("Ingrese el primer numero: ");
