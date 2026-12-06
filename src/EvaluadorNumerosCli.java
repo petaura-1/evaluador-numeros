@@ -78,12 +78,11 @@ public class EvaluadorNumerosCli {
 
         if (divisor == 0) {
             System.out.println("No se puede verificar un multiplo usando cero como divisor.");
-        } else if (evaluador.esMultiplo(numero, divisor)) {
-            System.out.println(numero + " es multiplo de " + divisor + ".");
-        } else {
-            System.out.println(numero + " no es multiplo de " + divisor + ".");
-        }
-    }
+       } else if (evaluador.esMultiplo(numero, divisor)) {
+    System.out.println("El numero " + numero + " SI es multiplo de " + divisor + ".");
+} else {
+    System.out.println("El numero " + numero + " NO es multiplo de " + divisor + ".");
+}
 
     private void clasificarNumero() {
         System.out.print("Ingrese un numero: ");
