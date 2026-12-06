@@ -56,11 +56,10 @@ public class EvaluadorNumerosCli {
         int numero = entrada.nextInt();
 
         if (evaluador.esPar(numero)) {
-            System.out.println("El numero es PAR.");
-        } else {
-            System.out.println("El numero es IMPAR.");
-        }
-    }
+    System.out.println("El numero " + numero + " es PAR.");
+} else {
+    System.out.println("El numero " + numero + " es IMPAR.");
+}
 
     private void verificarSigno() {
         System.out.print("Ingrese un numero: ");
